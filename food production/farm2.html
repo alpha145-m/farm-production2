@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farms Directory - Food Production System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    body { background: linear-gradient(to bottom, #f8f9fa, #e9f5e9); font-family: 'Segoe UI', sans-serif; }
+    .card { transition: all 0.3s ease; border: none; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+    .card-img-top { height: 220px; object-fit: cover; }
+    .badge-acre { font-size: 0.9rem; padding: 0.6em 1.2em; background: #198754; }
+    .section-title { position: relative; display: inline-block; }
+    .section-title::after { content: ''; position: absolute; bottom: -8px; left: 0; width: 60%; height: 4px; background: #198754; border-radius: 2px; }
+    footer { background: #1a3c34; }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  <h1 class="text-center mb-3 fw-bold text-success section-title">Our Productive Farms</h1>
+  <p class="text-center lead text-muted mb-5">Diverse Kenyan farms growing the nation's food — from highlands to lakeshores</p>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://media.gettyimages.com/id/1466713106/video/drone-point-of-view-sunrise-over-idyllic-green-corn-crop-on-farm.jpg?s=640x640&k=20&c=_mmEdoEhqWalWo7fGjEGRq6wp-QNumLz70gADdhw97c=" class="card-img-top" alt="Maize farm sunrise">
+        <div class="card-body">
+          <h5 class="card-title">Sunrise Maize Farm</h5>
+          <p class="card-text text-muted"><i class="bi bi-geo-alt-fill me-1"></i>Nakuru County</p>
+          <p><strong>Main Crop:</strong> Hybrid Maize</p>
+          <p><strong>Size:</strong> <span class="badge-acre">58 Acres</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://greenhouseinkenya.co.ke/wp-content/uploads/2025/05/Tomato-farming-in-Kenya.jpg" class="card-img-top" alt="Tomato greenhouse">
+        <div class="card-body">
+          <h5 class="card-title">Kiambu Fresh Greens</h5>
+          <p class="card-text text-muted"><i class="bi bi-geo-alt-fill me-1"></i>Kiambu County</p>
+          <p><strong>Main Crop:</strong> Greenhouse Tomatoes</p>
+          <p><strong>Size:</strong> <span class="badge-acre">22 Acres</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://thumbs.dreamstime.com/b/coffee-plantation-kenya-large-coffee-plantation-kenya-showing-rows-coffee-plants-lush-green-landscape-366406789.jpg" class="card-img-top" alt="Coffee plantation">
+        <div class="card-body">
+          <h5 class="card-title">Highland Coffee Estate</h5>
+          <p class="card-text text-muted"><i class="bi bi-geo-alt-fill me-1"></i>Nyeri County</p>
+          <p><strong>Main Crop:</strong> Arabica Coffee</p>
+          <p><strong>Size:</strong> <span class="badge-acre">45 Acres</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt-5 mb-4 fw-bold text-success section-title">Registered Farms Overview</h2>
+
+  <div class="table-responsive">
+    <table class="table table-hover table-striped table-bordered align-middle">
+      <thead class="table-success">
+        <tr>
+          <th>Farm ID</th>
+          <th>Farm Name</th>
+          <th>Owner</th>
+          <th>Location</th>
+          <th>Main Crop</th>
+          <th>Size (Acres)</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>F001</td>
+          <td>Sunrise Maize Farm</td>
+          <td>Jackline Sakwa</td>
+          <td>Nakuru</td>
+          <td>Maize</td>
+          <td>58</td>
+          <td><span class="badge bg-success">Active</span></td>
+        </tr>
+        <tr>
+          <td>F002</td>
+          <td>Kiambu Fresh Greens</td>
+          <td>Mary Wanjiku</td>
+          <td>Kiambu</td>
+          <td>Tomatoes</td>
+          <td>22</td>
+          <td><span class="badge bg-success">Active</span></td>
+        </tr>
+        <tr>
+          <td>F003</td>
+          <td>Highland Coffee Estate</td>
+          <td>Peter Mwangi</td>
+          <td>Nyeri</td>
+          <td>Coffee</td>
+          <td>45</td>
+          <td><span class="badge bg-success">Active</span></td>
+        </tr>
+        <tr>
+          <td>F004</td>
+          <td>Lakeside Rice Fields</td>
+          <td>David Otieno</td>
+          <td>Kisumu</td>
+          <td>Rice</td>
+          <td>38</td>
+          <td><span class="badge bg-success">Active</span></td>
+        </tr>
+        <tr>
+          <td>F005</td>
+          <td>Blue Waters Fish Farm</td>
+          <td>Grace Achieng</td>
+          <td>Homa Bay</td>
+          <td>Fish (Tilapia)</td>
+          <td>18</td>
+          <td><span class="badge bg-success">Active</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <p class="mb-0">Food Production Management System • Celebrating Kenyan Farmers • School Project 2026</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
